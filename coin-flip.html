@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coin Flip</title>
+  <link rel = "stylesheet" href="coin-flip.css">
+</head>
+<body>
+  <header>
+    <p class = "title">
+      Heads or Tails
+    </p>
+  </header>
+  <section>
+    <button onclick = "
+    userGuess = 'heads';
+    playGame(userGuess);
+    " class = "button-heads">
+      heads
+    </button>
+    <button onclick = "
+    userGuess = 'tails';
+    playGame(userGuess);
+    " class = "button-tails">
+      Tails
+    </button>
+  </section>
+  <div class = "result-display-div">
+    <p class = "js-result"></p>
+    <P class = "js-wins"></P>
+    <p class = "js-loses"></p>
+  </div>
+  <footer>
+    <button onclick = "
+    score.wins = 0;
+    score.losses = 0;
+    localStorage.removeItem('score');
+    document.querySelector('.js-result')
+      .innerHTML = 'Result';
+    document.querySelector('.js-wins')
+      .innerHTML = 'Wins: 0';
+    document.querySelector('.js-loses')
+      .innerHTML = 'Losses: 0';
+    " class = "reset-button">
+      Reset Score
+    </button>
+  </footer>
+  <script src = "coin-flip.js">
+  </script>
+</body>
+</html>
